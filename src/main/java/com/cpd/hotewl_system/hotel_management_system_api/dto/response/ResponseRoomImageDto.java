@@ -1,0 +1,16 @@
+package com.cpd.hotewl_system.hotel_management_system_api.dto.response;
+import lombok.*;
+
+@Getter
+@Setter
+@AllArgsConstructor
+@NoArgsConstructor
+@Builder
+public class ResponseRoomImageDto {
+    private Long id;
+    private String directory;
+    private String fileName;
+    private String hash;
+    private String resourceUrl;
+
+}
